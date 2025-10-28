@@ -1,0 +1,143 @@
+services:
+  auth-db:
+    image: postgres:16
+    container_name: auth_db
+    env_file:
+      - ./auth_service/.env
+    volumes:
+      - auth_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    ports:
+      - "5433:5432"
+  
+  task-db:
+    image: postgres:16
+    container_name: task_db
+    env_file:
+      - ./task_service/.env
+    volumes:
+      - task_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    ports:
+      - "5434:5432" 
+  
+  group-db:
+    image: postgres:16
+    container_name: group_db
+    env_file:
+      - ./group_service/.env
+    volumes:
+      - group_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    ports:
+      - "5435:5432" 
+
+  auth-service:
+    build: ./auth_service
+    container_name: auth_service
+    ports:
+      - "8001:8000"
+    env_file:
+      - ./auth_service/.env
+    depends_on:
+      auth-db:
+        condition: service_healthy
+    volumes:
+      - ./auth_service:/auth_service
+    restart: always
+
+  task-service:
+    build: ./task_service
+    container_name: task_service
+    ports:
+      - "8002:8000"
+    env_file:
+      - ./task_service/.env
+    depends_on:
+      task-db:
+        condition: service_healthy
+    volumes:
+          - ./task_service:/task_service
+    restart: always
+
+  group-service:
+    build: ./group_service
+    container_name: group_service
+    ports:
+      - "8003:8000"
+    env_file:
+      - ./group_service/.env
+    depends_on:
+      group-db:
+        condition: service_healthy
+    volumes:
+          - ./group_service:/group_service
+    restart: always
+
+  telegram-service:
+    build: ./telegram_service
+    container_name: telegram_service
+    ports:
+      - "8004:8000"
+    env_file:
+      - ./telegram_service/.env
+    volumes:
+      - ./telegram_service:/telegram_service
+    restart: always
+  
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"   # broker
+      - "15672:15672" # management UI
+    restart: always
+
+  redis:
+    image: redis:7
+    container_name: redis
+    ports:
+      - "6379:6379"
+    restart: always
+
+  notification-service:
+    build: ./notification_service
+    container_name: notification_service
+    env_file:
+      - ./notification_service/.env
+    depends_on:
+      - rabbitmq
+      - redis
+    volumes:
+      - ./notification_service:/notification_service
+    restart: always
+  
+  flower:
+    build: ./notification_service
+    command: celery -A celery_app.celery_app flower --port=5555
+    ports:
+      - "5555:5555"
+    env_file:
+      - ./notification_service/.env
+    depends_on:
+      - rabbitmq
+      - redis
+  
+  
+volumes:
+  auth_pg_data:
+  task_pg_data:
+  group_pg_data:
+    

@@ -1,0 +1,16 @@
+fastapi-users-db-sqlalchemy
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+asyncpg
+pydantic
+python-dotenv
+passlib[bcrypt]
+python-jose
+slowapi
+itsdangerous
+fastapi-users[sqlalchemy]
+fastapi-users[oauth]
+pydantic_settings
+sqladmin

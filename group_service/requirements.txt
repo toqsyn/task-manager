@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+asyncpg
+pydantic
+python-dotenv
+passlib[bcrypt]
+python-jose
+pydantic[email]
+httpx
+pydantic_settings
+sqladmin

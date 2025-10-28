@@ -1,0 +1,505 @@
+[2025-09-24 06:29:07,866] INFO in app.main: Application startup initiated
+[2025-09-24 06:29:07,906] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-24 06:29:07,907] INFO in app.main: Admin initialized successfully
+[2025-09-24 07:45:22,529] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/docs
+[2025-09-24 07:45:22,537] INFO in app.core.middleware: Response status: 200
+[2025-09-24 07:45:22,656] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/openapi.json
+[2025-09-24 07:45:22,732] INFO in app.core.middleware: Response status: 200
+[2025-09-24 07:57:54,393] INFO in app.main: Application startup initiated
+[2025-09-24 07:57:54,398] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-24 07:57:54,398] INFO in app.main: Admin initialized successfully
+[2025-09-24 07:58:56,131] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/docs
+[2025-09-24 07:58:56,133] INFO in app.core.middleware: Response status: 200
+[2025-09-24 07:58:56,209] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/openapi.json
+[2025-09-24 07:58:56,218] INFO in app.core.middleware: Response status: 200
+[2025-09-24 07:59:24,551] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 07:59:24,557] ERROR in app.db.db: Ошибка работы сессии БД: 'Settings' object has no attribute 'SECRET_WORD'
+[2025-09-24 08:02:04,866] INFO in app.main: Application shutdown
+[2025-09-24 08:02:07,000] INFO in app.main: Application startup initiated
+[2025-09-24 08:02:07,007] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-24 08:02:07,008] INFO in app.main: Admin initialized successfully
+[2025-09-24 08:02:14,252] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 08:02:14,410] INFO in app.core.middleware: Response status: 204
+[2025-09-24 08:02:41,872] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/me
+[2025-09-24 08:02:41,884] INFO in app.core.middleware: Response status: 200
+[2025-09-24 08:08:55,443] INFO in app.main: Application shutdown
+[2025-09-24 08:08:57,099] INFO in app.main: Application startup initiated
+[2025-09-24 08:08:57,108] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-24 08:08:57,108] INFO in app.main: Admin initialized successfully
+[2025-09-24 08:09:02,526] INFO in app.main: Application shutdown
+[2025-09-24 08:09:04,153] INFO in app.main: Application startup initiated
+[2025-09-24 08:09:04,159] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-24 08:09:04,160] INFO in app.main: Admin initialized successfully
+[2025-09-24 08:09:09,560] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/docs
+[2025-09-24 08:09:09,561] INFO in app.core.middleware: Response status: 200
+[2025-09-24 08:09:09,623] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/openapi.json
+[2025-09-24 08:09:09,631] INFO in app.core.middleware: Response status: 200
+[2025-09-24 08:09:26,732] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 08:09:26,829] INFO in app.core.middleware: Response status: 200
+[2025-09-24 09:34:02,231] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 09:34:02,504] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:07:43,207] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/me
+[2025-09-24 10:07:43,218] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 10:07:43,221] INFO in app.core.middleware: Response status: 401
+[2025-09-24 10:08:00,436] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 10:08:00,492] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:08:03,274] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/me
+[2025-09-24 10:08:03,370] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:09:04,044] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/me
+[2025-09-24 10:09:04,052] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:13:05,989] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:13:05,993] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 10:13:05,994] INFO in app.core.middleware: Response status: 401
+[2025-09-24 10:14:44,828] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/users/me
+[2025-09-24 10:14:44,831] INFO in app.core.middleware: Response status: 405
+[2025-09-24 10:14:52,274] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/me
+[2025-09-24 10:14:52,277] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 10:14:52,279] INFO in app.core.middleware: Response status: 401
+[2025-09-24 10:15:38,126] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 10:15:38,222] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:15:57,482] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 10:15:57,541] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:16:33,301] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/me
+[2025-09-24 10:16:33,307] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:18:34,094] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:18:34,098] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:25:46,519] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:25:46,522] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:26:08,428] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:26:08,434] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:26:11,030] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:26:11,033] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:27:18,288] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:27:18,294] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:29:09,355] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:29:09,359] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:31:27,142] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:31:27,146] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:33:55,873] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:33:55,878] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:34:43,554] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:34:43,560] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:35:17,835] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:35:17,838] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:48:28,551] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:48:28,555] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:54:44,816] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:54:44,820] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:55:01,812] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:55:01,816] INFO in app.core.middleware: Response status: 200
+[2025-09-24 10:55:56,924] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 10:55:56,927] INFO in app.core.middleware: Response status: 200
+[2025-09-24 11:07:21,778] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 11:07:21,785] INFO in app.core.middleware: Response status: 200
+[2025-09-24 11:30:53,700] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 11:30:53,705] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 11:30:53,707] INFO in app.core.middleware: Response status: 401
+[2025-09-24 11:31:06,285] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/me
+[2025-09-24 11:31:06,288] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 11:31:06,289] INFO in app.core.middleware: Response status: 401
+[2025-09-24 11:31:16,597] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 11:31:16,766] INFO in app.core.middleware: Response status: 200
+[2025-09-24 11:31:28,665] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 11:31:28,671] INFO in app.core.middleware: Response status: 200
+[2025-09-24 13:55:18,310] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 13:55:18,382] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 13:55:18,386] INFO in app.core.middleware: Response status: 401
+[2025-09-24 13:55:24,696] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 13:55:24,921] INFO in app.core.middleware: Response status: 200
+[2025-09-24 13:55:37,766] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 13:55:37,788] INFO in app.core.middleware: Response status: 200
+[2025-09-24 13:56:25,961] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 13:56:25,967] INFO in app.core.middleware: Response status: 200
+[2025-09-24 13:57:01,908] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 13:57:01,914] INFO in app.core.middleware: Response status: 200
+[2025-09-24 13:58:03,277] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 13:58:03,284] INFO in app.core.middleware: Response status: 200
+[2025-09-24 13:59:22,405] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/me
+[2025-09-24 13:59:22,410] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 13:59:22,411] INFO in app.core.middleware: Response status: 401
+[2025-09-24 13:59:41,322] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 13:59:41,400] INFO in app.core.middleware: Response status: 200
+[2025-09-24 13:59:43,701] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/me
+[2025-09-24 13:59:43,705] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,188] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin
+[2025-09-24 17:37:11,246] INFO in app.core.middleware: Response status: 307
+[2025-09-24 17:37:11,259] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/
+[2025-09-24 17:37:11,281] WARNING in app.admin.admin: Попытка доступа к админке без авторизации
+[2025-09-24 17:37:11,306] INFO in app.core.middleware: Response status: 302
+[2025-09-24 17:37:11,316] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/login
+[2025-09-24 17:37:11,463] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,503] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/tabler.min.css
+[2025-09-24 17:37:11,519] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/tabler-icons.min.css
+[2025-09-24 17:37:11,529] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/fontawesome.min.css
+[2025-09-24 17:37:11,533] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/select2.min.css
+[2025-09-24 17:37:11,536] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/flatpickr.min.css
+[2025-09-24 17:37:11,547] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/main.css
+[2025-09-24 17:37:11,561] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,561] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,564] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,565] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,566] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,566] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,574] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/jquery.min.js
+[2025-09-24 17:37:11,575] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/tabler.min.js
+[2025-09-24 17:37:11,578] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/popper.min.js
+[2025-09-24 17:37:11,582] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/bootstrap.min.js
+[2025-09-24 17:37:11,583] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/select2.full.min.js
+[2025-09-24 17:37:11,585] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,586] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,587] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,588] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,589] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,599] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/flatpickr.min.js
+[2025-09-24 17:37:11,604] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/main.js
+[2025-09-24 17:37:11,608] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,611] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:11,693] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/favicon.ico
+[2025-09-24 17:37:11,705] INFO in app.core.middleware: Response status: 404
+[2025-09-24 17:37:23,026] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/admin/login
+[2025-09-24 17:37:23,267] INFO in app.admin.admin: Администратор admin@example.com успешно вошёл в систему
+[2025-09-24 17:37:23,286] INFO in app.core.middleware: Response status: 302
+[2025-09-24 17:37:23,291] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/
+[2025-09-24 17:37:23,356] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:23,392] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/webfonts/fa-solid-900.woff2
+[2025-09-24 17:37:23,399] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:25,340] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/user/list
+[2025-09-24 17:37:25,552] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:27,802] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/user/create
+[2025-09-24 17:37:27,846] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:37:45,802] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/admin/user/create
+[2025-09-24 17:37:45,881] ERROR in sqladmin.application: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityError) <class 'asyncpg.exceptions.NotNullViolationError'>: null value in column "telegram_id" of relation "users" violates not-null constraint
+DETAIL:  Failing row contains (null, null, null, STUDENT, user@example.com, useruser, t, f, f, 3, 2025-09-24 17:37:45.856183+00, 2025-09-24 17:37:45.856183+00).
+[SQL: INSERT INTO users (telegram_id, username, full_name, role, email, hashed_password, is_active, is_superuser, is_verified) VALUES ($1::VARCHAR, $2::VARCHAR, $3::VARCHAR, $4::userrole, $5::VARCHAR, $6::VARCHAR, $7::BOOLEAN, $8::BOOLEAN, $9::BOOLEAN) RETURNING users.id, users.created_at, users.updated_at]
+[parameters: (None, None, None, 'STUDENT', 'user@example.com', 'useruser', True, False, False)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 545, in _prepare_and_execute
+    self._rows = deque(await prepared_stmt.fetch(*parameters))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/asyncpg/prepared_stmt.py", line 176, in fetch
+    data = await self.__bind_execute(args, 0, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/asyncpg/prepared_stmt.py", line 267, in __bind_execute
+    data, status, _ = await self.__do_execute(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/asyncpg/prepared_stmt.py", line 256, in __do_execute
+    return await executor(protocol)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncpg/protocol/protocol.pyx", line 206, in bind_execute
+asyncpg.exceptions.NotNullViolationError: null value in column "telegram_id" of relation "users" violates not-null constraint
+DETAIL:  Failing row contains (null, null, null, STUDENT, user@example.com, useruser, t, f, f, 3, 2025-09-24 17:37:45.856183+00, 2025-09-24 17:37:45.856183+00).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 580, in execute
+    self._adapt_connection.await_(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 558, in _prepare_and_execute
+    self._handle_exception(error)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 508, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 792, in _handle_exception
+    raise translated_error from error
+sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_dbapi.IntegrityError: <class 'asyncpg.exceptions.NotNullViolationError'>: null value in column "telegram_id" of relation "users" violates not-null constraint
+DETAIL:  Failing row contains (null, null, null, STUDENT, user@example.com, useruser, t, f, f, 3, 2025-09-24 17:37:45.856183+00, 2025-09-24 17:37:45.856183+00).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqladmin/application.py", line 545, in create
+    obj = await model_view.insert_model(request, form_data_dict)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqladmin/models.py", line 1048, in insert_model
+    return await Query(self).insert(data, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqladmin/_queries.py", line 226, in insert
+    return await self._insert_async(data, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqladmin/_queries.py", line 214, in _insert_async
+    await session.commit()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/ext/asyncio/session.py", line 1014, in commit
+    await greenlet_spawn(self.sync_session.commit)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 203, in greenlet_spawn
+    result = context.switch(value)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1313, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1288, in _prepare_impl
+    self.session.flush()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4345, in flush
+    self._flush(objects)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4480, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 4441, in _flush
+    flush_context.execute()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 580, in execute
+    self._adapt_connection.await_(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 558, in _prepare_and_execute
+    self._handle_exception(error)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 508, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 792, in _handle_exception
+    raise translated_error from error
+sqlalchemy.exc.IntegrityError: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityError) <class 'asyncpg.exceptions.NotNullViolationError'>: null value in column "telegram_id" of relation "users" violates not-null constraint
+DETAIL:  Failing row contains (null, null, null, STUDENT, user@example.com, useruser, t, f, f, 3, 2025-09-24 17:37:45.856183+00, 2025-09-24 17:37:45.856183+00).
+[SQL: INSERT INTO users (telegram_id, username, full_name, role, email, hashed_password, is_active, is_superuser, is_verified) VALUES ($1::VARCHAR, $2::VARCHAR, $3::VARCHAR, $4::userrole, $5::VARCHAR, $6::VARCHAR, $7::BOOLEAN, $8::BOOLEAN, $9::BOOLEAN) RETURNING users.id, users.created_at, users.updated_at]
+[parameters: (None, None, None, 'STUDENT', 'user@example.com', 'useruser', True, False, False)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+[2025-09-24 17:37:45,916] INFO in app.core.middleware: Response status: 400
+[2025-09-24 17:39:10,281] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/docs
+[2025-09-24 17:39:10,288] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:39:10,372] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/openapi.json
+[2025-09-24 17:39:10,380] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:39:31,988] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-24 17:39:32,105] ERROR in app.db.db: Ошибка работы сессии БД: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityError) <class 'asyncpg.exceptions.UniqueViolationError'>: duplicate key value violates unique constraint "ix_users_telegram_id"
+DETAIL:  Key (telegram_id)=(string) already exists.
+[SQL: INSERT INTO users (telegram_id, username, full_name, role, email, hashed_password, is_active, is_superuser, is_verified) VALUES ($1::VARCHAR, $2::VARCHAR, $3::VARCHAR, $4::userrole, $5::VARCHAR, $6::VARCHAR, $7::BOOLEAN, $8::BOOLEAN, $9::BOOLEAN) RETURNING users.id, users.created_at, users.updated_at]
+[parameters: ('string', 'string', 'string', 'STUDENT', 'user@example.com', '$argon2id$v=19$m=65536,t=3,p=4$+1TadN1jDG+tE8Q/Ltdv7Q$hZIqIytqDZa4rI+OqNE5WxZ6dAir2YpRaTAm8YRKh10', True, False, False)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+[2025-09-24 17:40:01,780] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-24 17:40:01,851] ERROR in app.db.db: Ошибка работы сессии БД: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityError) <class 'asyncpg.exceptions.UniqueViolationError'>: duplicate key value violates unique constraint "ix_users_telegram_id"
+DETAIL:  Key (telegram_id)=(string) already exists.
+[SQL: INSERT INTO users (telegram_id, username, full_name, role, email, hashed_password, is_active, is_superuser, is_verified) VALUES ($1::VARCHAR, $2::VARCHAR, $3::VARCHAR, $4::userrole, $5::VARCHAR, $6::VARCHAR, $7::BOOLEAN, $8::BOOLEAN, $9::BOOLEAN) RETURNING users.id, users.created_at, users.updated_at]
+[parameters: ('string', 'string', 'string', 'STUDENT', 'user@example.com', '$argon2id$v=19$m=65536,t=3,p=4$QA/pWHm7S2HNUCCavuUong$gUHgEfeY9+40BylktqM+48mehTLjgOw0bccxWNB2wRk', True, False, False)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+[2025-09-24 17:40:16,329] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-24 17:40:16,442] ERROR in app.db.db: Ошибка работы сессии БД: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityError) <class 'asyncpg.exceptions.UniqueViolationError'>: duplicate key value violates unique constraint "ix_users_telegram_id"
+DETAIL:  Key (telegram_id)=(string) already exists.
+[SQL: INSERT INTO users (telegram_id, username, full_name, role, email, hashed_password, is_active, is_superuser, is_verified) VALUES ($1::VARCHAR, $2::VARCHAR, $3::VARCHAR, $4::userrole, $5::VARCHAR, $6::VARCHAR, $7::BOOLEAN, $8::BOOLEAN, $9::BOOLEAN) RETURNING users.id, users.created_at, users.updated_at]
+[parameters: ('string', 'string', 'string', 'STUDENT', 'user@example.com', '$argon2id$v=19$m=65536,t=3,p=4$NExFE5twgm1b3c950zF1VA$6x+XxkVA0aCjRffifU+M6TIOXzsj4BtqkY/iTnj1X7Y', True, False, False)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+[2025-09-24 17:41:02,238] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-24 17:41:02,299] ERROR in app.db.db: Ошибка работы сессии БД: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityError) <class 'asyncpg.exceptions.UniqueViolationError'>: duplicate key value violates unique constraint "ix_users_username"
+DETAIL:  Key (username)=(string) already exists.
+[SQL: INSERT INTO users (telegram_id, username, full_name, role, email, hashed_password, is_active, is_superuser, is_verified) VALUES ($1::VARCHAR, $2::VARCHAR, $3::VARCHAR, $4::userrole, $5::VARCHAR, $6::VARCHAR, $7::BOOLEAN, $8::BOOLEAN, $9::BOOLEAN) RETURNING users.id, users.created_at, users.updated_at]
+[parameters: ('string1', 'string', 'string', 'STUDENT', 'user@example.com', '$argon2id$v=19$m=65536,t=3,p=4$UCYdhZW+Al/owrPpBdGh6Q$YhtAhlsXSlC5/VSnkNORziik+oplpQA2txWB4tDuAHA', True, False, False)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+[2025-09-24 17:41:32,805] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-24 17:41:32,887] INFO in app.core.middleware: Response status: 201
+[2025-09-24 17:41:44,840] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-24 17:41:44,911] INFO in app.core.middleware: Response status: 201
+[2025-09-24 17:42:15,199] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-24 17:42:15,202] WARNING in app.core.user: Пароль слишком короткий для пользователя email=manager@example.com
+[2025-09-24 17:42:15,206] ERROR in app.db.db: Ошибка работы сессии БД: 400: {'code': <ErrorCode.REGISTER_INVALID_PASSWORD: 'REGISTER_INVALID_PASSWORD'>, 'reason': 'Пароль должен быть длиннее 7 символов'}
+[2025-09-24 17:42:15,208] INFO in app.core.middleware: Response status: 400
+[2025-09-24 17:42:23,968] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-24 17:42:24,070] INFO in app.core.middleware: Response status: 201
+[2025-09-24 17:46:18,215] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 17:46:18,313] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:46:53,107] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 17:46:53,120] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:46:53,133] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/0
+[2025-09-24 17:46:53,135] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 17:46:53,136] INFO in app.core.middleware: Response status: 401
+[2025-09-24 17:48:43,849] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 17:48:43,855] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:48:43,875] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 17:48:43,879] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 17:48:43,881] INFO in app.core.middleware: Response status: 401
+[2025-09-24 17:49:54,256] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 17:49:54,263] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:49:54,275] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/2
+[2025-09-24 17:49:54,277] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 17:49:54,279] INFO in app.core.middleware: Response status: 401
+[2025-09-24 17:52:32,922] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/8
+[2025-09-24 17:52:32,925] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 17:52:32,926] INFO in app.core.middleware: Response status: 401
+[2025-09-24 17:52:37,679] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/2
+[2025-09-24 17:52:37,681] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 17:52:37,681] INFO in app.core.middleware: Response status: 401
+[2025-09-24 17:52:56,265] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 17:52:56,331] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:53:17,981] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/2
+[2025-09-24 17:53:17,991] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:53:25,684] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/users/8
+[2025-09-24 17:53:25,695] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:54:04,164] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 17:54:04,170] INFO in app.core.middleware: Response status: 200
+[2025-09-24 17:54:04,184] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 17:54:04,186] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 17:54:04,187] INFO in app.core.middleware: Response status: 401
+[2025-09-24 17:59:26,127] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 17:59:26,132] INFO in app.core.middleware: Response status: 200
+[2025-09-24 18:07:06,928] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 18:07:06,932] INFO in app.core.middleware: Response status: 200
+[2025-09-24 18:07:21,418] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 18:07:21,422] INFO in app.core.middleware: Response status: 200
+[2025-09-24 18:10:44,143] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 18:10:44,148] INFO in app.core.middleware: Response status: 200
+[2025-09-24 18:10:54,102] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 18:10:54,107] INFO in app.core.middleware: Response status: 200
+[2025-09-24 18:11:27,732] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 18:11:27,738] INFO in app.core.middleware: Response status: 200
+[2025-09-24 18:11:32,724] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 18:11:32,729] INFO in app.core.middleware: Response status: 200
+[2025-09-24 19:39:41,834] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 19:39:41,942] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 19:39:41,949] INFO in app.core.middleware: Response status: 401
+[2025-09-24 19:45:33,737] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 19:45:34,019] INFO in app.core.middleware: Response status: 200
+[2025-09-24 19:45:51,539] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 19:45:51,585] INFO in app.core.middleware: Response status: 200
+[2025-09-24 19:50:43,568] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 19:50:43,575] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:04:17,203] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:04:17,212] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:04:21,606] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:04:21,624] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:04:59,996] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:05:00,003] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:08:46,200] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:08:46,205] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:08:46,218] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 20:08:46,228] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:11:14,465] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:11:14,471] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:11:49,148] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:11:49,157] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:11:49,182] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/0
+[2025-09-24 20:11:49,193] ERROR in app.db.db: Ошибка работы сессии БД: 404: Not Found
+[2025-09-24 20:11:49,196] INFO in app.core.middleware: Response status: 404
+[2025-09-24 20:11:56,785] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:11:56,805] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:11:56,882] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 20:11:56,909] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:12:48,094] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:12:48,210] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:12:48,290] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 20:12:48,327] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:25:12,002] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:25:12,007] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:25:12,020] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 20:25:12,027] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:25:55,698] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:25:55,707] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:25:55,722] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 20:25:55,727] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:36:51,896] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:36:51,903] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:36:51,914] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 20:36:51,920] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:54:51,561] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:54:51,565] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 20:54:51,565] INFO in app.core.middleware: Response status: 401
+[2025-09-24 20:55:00,058] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 20:55:00,245] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:55:13,261] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:55:13,265] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:55:13,276] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 20:55:13,281] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:57:42,643] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:57:42,647] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:58:07,958] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 20:58:07,962] INFO in app.core.middleware: Response status: 200
+[2025-09-24 20:58:07,971] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 20:58:07,977] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:01:26,190] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:01:26,193] ERROR in app.db.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-24 21:01:26,194] INFO in app.core.middleware: Response status: 401
+[2025-09-24 21:01:34,905] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/jwt/login
+[2025-09-24 21:01:34,980] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:01:51,654] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:01:51,659] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:01:57,421] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:01:57,426] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:01:57,435] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 21:01:57,442] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:03:55,603] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:03:55,609] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:04:53,486] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:04:53,491] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:04:53,499] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 21:04:53,503] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:30:10,485] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:30:10,489] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:30:10,501] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 21:30:10,506] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:30:10,526] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:30:10,531] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:30:33,281] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:30:33,285] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:30:33,297] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 21:30:33,303] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:30:33,323] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:30:33,328] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:30:47,241] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:30:47,248] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:30:47,262] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 21:30:47,272] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:30:47,305] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:30:47,311] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:37:05,454] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:37:05,461] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:37:05,473] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/8
+[2025-09-24 21:37:05,478] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:37:05,506] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:37:05,511] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:38:54,832] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:38:54,839] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:39:10,297] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:39:10,302] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:39:16,166] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:39:16,169] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:40:27,711] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:40:27,715] INFO in app.core.middleware: Response status: 200
+[2025-09-24 21:40:36,905] INFO in app.core.middleware: Incoming request: GET http://auth-service:8000/users/me
+[2025-09-24 21:40:36,909] INFO in app.core.middleware: Response status: 200

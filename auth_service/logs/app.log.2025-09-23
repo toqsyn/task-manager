@@ -1,0 +1,205 @@
+[2025-09-23 05:40:38,942] INFO in app.main: Application startup initiated
+[2025-09-23 05:40:38,956] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 05:40:38,957] INFO in app.main: Admin initialized successfully
+[2025-09-23 05:40:46,899] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/docs
+[2025-09-23 05:40:46,900] INFO in app.core.middleware: Response status: 200
+[2025-09-23 05:40:47,172] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/openapi.json
+[2025-09-23 05:40:47,183] INFO in app.core.middleware: Response status: 200
+[2025-09-23 05:46:48,721] INFO in app.main: Application shutdown
+[2025-09-23 05:46:51,552] INFO in app.main: Application startup initiated
+[2025-09-23 05:46:51,562] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 05:46:51,563] INFO in app.main: Admin initialized successfully
+[2025-09-23 05:54:26,774] INFO in app.main: Application shutdown
+[2025-09-23 05:54:28,822] INFO in app.main: Application startup initiated
+[2025-09-23 05:54:28,833] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 05:54:28,835] INFO in app.main: Admin initialized successfully
+[2025-09-23 05:54:45,765] INFO in app.main: Application shutdown
+[2025-09-23 05:54:47,389] INFO in app.main: Application startup initiated
+[2025-09-23 05:54:47,394] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 05:54:47,395] INFO in app.main: Admin initialized successfully
+[2025-09-23 05:56:05,955] INFO in app.main: Application shutdown
+[2025-09-23 05:56:08,464] INFO in app.main: Application startup initiated
+[2025-09-23 05:56:08,473] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 05:56:08,473] INFO in app.main: Admin initialized successfully
+[2025-09-23 06:40:05,854] INFO in app.main: Application shutdown
+[2025-09-23 06:40:08,891] INFO in app.main: Application startup initiated
+[2025-09-23 06:40:08,911] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 06:40:08,912] INFO in app.main: Admin initialized successfully
+[2025-09-23 06:40:45,977] INFO in app.main: Application shutdown
+[2025-09-23 06:40:48,154] INFO in app.main: Application startup initiated
+[2025-09-23 06:40:48,164] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 06:40:48,164] INFO in app.main: Admin initialized successfully
+[2025-09-23 06:44:02,944] INFO in app.main: Application shutdown
+[2025-09-23 06:44:05,313] INFO in app.main: Application startup initiated
+[2025-09-23 06:44:05,323] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 06:44:05,324] INFO in app.main: Admin initialized successfully
+[2025-09-23 06:49:46,403] INFO in app.main: Application shutdown
+[2025-09-23 06:49:48,555] INFO in app.main: Application startup initiated
+[2025-09-23 06:49:48,570] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 06:49:48,570] INFO in app.main: Admin initialized successfully
+[2025-09-23 06:55:09,605] INFO in app.main: Application shutdown
+[2025-09-23 06:55:12,776] INFO in app.main: Application startup initiated
+[2025-09-23 06:55:12,795] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 06:55:12,796] INFO in app.main: Admin initialized successfully
+[2025-09-23 07:09:45,510] INFO in app.main: Application shutdown
+[2025-09-23 07:09:48,740] INFO in app.main: Application startup initiated
+[2025-09-23 07:09:48,758] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 07:09:48,758] INFO in app.main: Admin initialized successfully
+[2025-09-23 07:09:53,468] INFO in app.main: Application shutdown
+[2025-09-23 07:09:57,371] INFO in app.main: Application startup initiated
+[2025-09-23 07:09:57,384] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 07:09:57,390] INFO in app.main: Admin initialized successfully
+[2025-09-23 07:10:31,372] INFO in app.main: Application shutdown
+[2025-09-23 07:10:35,411] INFO in app.main: Application startup initiated
+[2025-09-23 07:10:35,430] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 07:10:35,430] INFO in app.main: Admin initialized successfully
+[2025-09-23 07:13:10,507] INFO in app.main: Application shutdown
+[2025-09-23 07:13:13,050] INFO in app.main: Application startup initiated
+[2025-09-23 07:13:13,062] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 07:13:13,062] INFO in app.main: Admin initialized successfully
+[2025-09-23 08:41:17,091] INFO in app.main: Application shutdown
+[2025-09-23 08:41:23,171] INFO in app.main: Application startup initiated
+[2025-09-23 08:41:23,190] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 08:41:23,190] INFO in app.main: Admin initialized successfully
+[2025-09-23 08:42:47,373] INFO in app.main: Application shutdown
+[2025-09-23 08:42:52,703] INFO in app.main: Application startup initiated
+[2025-09-23 08:42:52,732] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 08:42:52,733] INFO in app.main: Admin initialized successfully
+[2025-09-23 08:44:11,398] INFO in app.main: Application shutdown
+[2025-09-23 08:44:14,284] INFO in app.main: Application startup initiated
+[2025-09-23 08:44:14,295] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 08:44:14,295] INFO in app.main: Admin initialized successfully
+[2025-09-23 08:50:03,784] INFO in app.main: Application shutdown
+[2025-09-23 08:50:17,235] INFO in app.main: Application startup initiated
+[2025-09-23 08:50:17,246] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 08:50:17,246] INFO in app.main: Admin initialized successfully
+[2025-09-23 08:50:25,566] INFO in app.main: Application shutdown
+[2025-09-23 08:50:30,036] INFO in app.main: Application startup initiated
+[2025-09-23 08:50:30,046] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 08:50:30,047] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:05:59,014] INFO in app.main: Application shutdown
+[2025-09-23 09:06:03,879] INFO in app.main: Application startup initiated
+[2025-09-23 09:06:03,891] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:06:03,892] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:06:19,950] INFO in app.main: Application shutdown
+[2025-09-23 09:06:25,399] INFO in app.main: Application startup initiated
+[2025-09-23 09:06:25,412] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:06:25,419] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:07:18,797] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/docs
+[2025-09-23 09:07:18,804] INFO in app.core.middleware: Response status: 200
+[2025-09-23 09:07:19,165] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/openapi.json
+[2025-09-23 09:07:19,217] INFO in app.core.middleware: Response status: 200
+[2025-09-23 09:07:33,656] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-23 09:07:33,684] WARNING in app.core.user: Пароль слишком короткий для пользователя email=admin@example.com
+[2025-09-23 09:07:33,685] ERROR in app.db.db: Ошибка работы сессии БД: 400: {'code': <ErrorCode.REGISTER_INVALID_PASSWORD: 'REGISTER_INVALID_PASSWORD'>, 'reason': 'Пароль должен быть длиннее 7 символов'}
+[2025-09-23 09:07:33,686] INFO in app.core.middleware: Response status: 400
+[2025-09-23 09:07:43,757] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-23 09:07:44,153] INFO in app.core.middleware: Response status: 201
+[2025-09-23 09:10:17,288] INFO in app.main: Application shutdown
+[2025-09-23 09:10:23,048] INFO in app.main: Application startup initiated
+[2025-09-23 09:10:23,058] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:10:23,060] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:22:38,787] INFO in app.main: Application shutdown
+[2025-09-23 09:47:53,752] INFO in app.main: Application startup initiated
+[2025-09-23 09:47:53,774] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:47:53,782] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:48:08,756] INFO in app.main: Application shutdown
+[2025-09-23 09:49:02,384] INFO in app.main: Application startup initiated
+[2025-09-23 09:49:02,403] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:49:02,404] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:49:46,703] INFO in app.main: Application startup initiated
+[2025-09-23 09:49:46,723] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:49:46,723] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:50:21,575] INFO in app.main: Application shutdown
+[2025-09-23 09:51:25,754] INFO in app.main: Application startup initiated
+[2025-09-23 09:51:25,775] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:51:25,775] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:51:31,106] INFO in app.main: Application shutdown
+[2025-09-23 09:51:39,984] INFO in app.main: Application startup initiated
+[2025-09-23 09:51:40,013] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:51:40,013] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:52:27,270] INFO in app.main: Application startup initiated
+[2025-09-23 09:52:27,290] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:52:27,290] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:56:23,892] INFO in app.main: Application shutdown
+[2025-09-23 09:56:31,671] INFO in app.main: Application startup initiated
+[2025-09-23 09:56:31,701] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:56:31,702] INFO in app.main: Admin initialized successfully
+[2025-09-23 09:56:36,123] INFO in app.main: Application shutdown
+[2025-09-23 09:56:45,013] INFO in app.main: Application startup initiated
+[2025-09-23 09:56:45,034] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 09:56:45,035] INFO in app.main: Admin initialized successfully
+[2025-09-23 10:00:07,480] INFO in app.main: Application startup initiated
+[2025-09-23 10:00:07,511] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 10:00:07,511] INFO in app.main: Admin initialized successfully
+[2025-09-23 10:51:59,192] INFO in app.main: Application startup initiated
+[2025-09-23 10:51:59,282] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 10:51:59,292] INFO in app.main: Admin initialized successfully
+[2025-09-23 10:52:12,239] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/docs
+[2025-09-23 10:52:12,248] INFO in app.core.middleware: Response status: 200
+[2025-09-23 10:52:12,559] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/openapi.json
+[2025-09-23 10:52:12,648] INFO in app.core.middleware: Response status: 200
+[2025-09-23 10:52:49,897] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-23 10:52:51,237] ERROR in app.db.db: Ошибка работы сессии БД: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityError) <class 'asyncpg.exceptions.NotNullViolationError'>: null value in column "telegram_id" of relation "users" violates not-null constraint
+DETAIL:  Failing row contains (null, null, null, STUDENT, admin@example.com, $argon2id$v=19$m=65536,t=3,p=4$8t4DLKN2x5Hq0bBNQ8qnLg$Tfx+PY9cpG..., t, f, f, 1, 2025-09-23 10:52:50.288877+00, 2025-09-23 10:52:50.288877+00).
+[SQL: INSERT INTO users (telegram_id, username, full_name, role, email, hashed_password, is_active, is_superuser, is_verified) VALUES ($1::VARCHAR, $2::VARCHAR, $3::VARCHAR, $4::userrole, $5::VARCHAR, $6::VARCHAR, $7::BOOLEAN, $8::BOOLEAN, $9::BOOLEAN) RETURNING users.id, users.created_at, users.updated_at]
+[parameters: (None, None, None, 'STUDENT', 'admin@example.com', '$argon2id$v=19$m=65536,t=3,p=4$8t4DLKN2x5Hq0bBNQ8qnLg$Tfx+PY9cpGAizM6o4mXkGRIabhaN3V/BA+nZhsAf4kk', True, False, False)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+[2025-09-23 10:54:36,493] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/docs
+[2025-09-23 10:54:36,502] INFO in app.core.middleware: Response status: 200
+[2025-09-23 10:54:36,853] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/openapi.json
+[2025-09-23 10:54:36,862] INFO in app.core.middleware: Response status: 200
+[2025-09-23 10:54:43,362] INFO in app.main: Application shutdown
+[2025-09-23 10:54:58,292] INFO in app.main: Application startup initiated
+[2025-09-23 10:54:58,342] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 10:54:58,342] INFO in app.main: Admin initialized successfully
+[2025-09-23 10:54:58,382] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/docs
+[2025-09-23 10:54:58,392] INFO in app.core.middleware: Response status: 200
+[2025-09-23 10:54:58,582] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/openapi.json
+[2025-09-23 10:54:58,672] INFO in app.core.middleware: Response status: 200
+[2025-09-23 10:55:22,141] INFO in app.core.middleware: Incoming request: POST http://localhost:8001/auth/register
+[2025-09-23 10:55:23,281] INFO in app.core.middleware: Response status: 201
+[2025-09-23 12:10:50,235] INFO in app.main: Application startup initiated
+[2025-09-23 12:10:50,243] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-23 12:10:50,243] INFO in app.main: Admin initialized successfully
+[2025-09-23 12:12:50,764] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin
+[2025-09-23 12:12:50,765] INFO in app.core.middleware: Response status: 307
+[2025-09-23 12:12:50,768] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/
+[2025-09-23 12:12:50,806] WARNING in app.admin.admin: Неудачная аутентификация, user_id=1
+[2025-09-23 12:12:50,807] INFO in app.core.middleware: Response status: 302
+[2025-09-23 12:12:50,810] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/login
+[2025-09-23 12:12:50,820] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,838] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/tabler.min.css
+[2025-09-23 12:12:50,841] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/tabler-icons.min.css
+[2025-09-23 12:12:50,842] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/fontawesome.min.css
+[2025-09-23 12:12:50,842] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/select2.min.css
+[2025-09-23 12:12:50,843] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/flatpickr.min.css
+[2025-09-23 12:12:50,844] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/css/main.css
+[2025-09-23 12:12:50,846] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,848] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,849] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,849] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,850] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,851] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,853] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/jquery.min.js
+[2025-09-23 12:12:50,855] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/tabler.min.js
+[2025-09-23 12:12:50,856] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/popper.min.js
+[2025-09-23 12:12:50,857] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/bootstrap.min.js
+[2025-09-23 12:12:50,859] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,860] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,861] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,862] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,863] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/select2.full.min.js
+[2025-09-23 12:12:50,865] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/flatpickr.min.js
+[2025-09-23 12:12:50,867] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/admin/statics/js/main.js
+[2025-09-23 12:12:50,868] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,871] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,872] INFO in app.core.middleware: Response status: 200
+[2025-09-23 12:12:50,937] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/favicon.ico
+[2025-09-23 12:12:50,938] INFO in app.core.middleware: Response status: 404
+[2025-09-23 12:12:51,962] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/
+[2025-09-23 12:12:51,963] INFO in app.core.middleware: Response status: 404
+[2025-09-23 13:26:55,796] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/docs
+[2025-09-23 13:26:55,810] INFO in app.core.middleware: Response status: 200
+[2025-09-23 13:26:55,877] INFO in app.core.middleware: Incoming request: GET http://localhost:8001/openapi.json
+[2025-09-23 13:26:55,934] INFO in app.core.middleware: Response status: 200
